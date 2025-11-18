@@ -1,0 +1,54 @@
+/* src/components/GlobalNav.css */
+
+/* El "mentón" (la barra negra fija de abajo) */
+.global-nav {
+  /* Ya no tiene position: absolute */
+  height: 90px; /* Altura del mentón */
+  width: 100%;
+  background-color: #000; /* Fondo negro sólido */
+  
+  /* Centra el botón de inicio */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* No permitas que se encoja */
+  flex-shrink: 0;
+
+  /* Sutil borde superior para simular el hardware */
+  border-top: 1px solid #333;
+  z-index: 50;
+}
+
+/* El botón de inicio redondo */
+.home-button {
+  width: 60px;
+  height: 60px;
+  background-color: #222; /* Color del botón */
+  border: 1px solid #444; /* Borde del botón */
+  border-radius: 50%; /* ¡Lo hace un círculo! */
+  cursor: pointer;
+
+  /* Centra el icono cuadrado de adentro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Quita estilos de botón por defecto */
+  padding: 0;
+  
+  transition: background-color 0.2s;
+}
+
+.home-button:hover {
+  background-color: #333;
+}
+
+/* El icónico "cuadrado redondeado" dentro del botón */
+.home-button::after {
+  content: '';
+  width: 22px;
+  height: 22px;
+  border: 2px solid #999; /* Color del icono */
+  border-radius: 6px; /* Bordes redondeados del icono */
+}
